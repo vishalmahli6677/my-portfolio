@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -5,6 +6,42 @@ import { motion } from "framer-motion";
 const projects = [
   {
     number: "01",
+    title: "Laptop Price Predictor",
+    subtitle: "Supervised Machine Learning",
+    description:
+      "Developed a machine learning regression model to predict laptop prices based on specifications such as RAM, processor, storage, operating system and other hardware features. Performed data cleaning, feature engineering, categorical encoding and model evaluation.",
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Scikit-learn",
+      "Linear Regression",
+      "Feature Engineering",
+    ],
+    result: "Laptop price prediction using hardware specifications",
+    category: "Data Science",
+    status: "Completed",
+  },
+  {
+    number: "02",
+    title: "Email Spam Classification",
+    subtitle: "Text Classification",
+    description:
+      "Explored text preprocessing and supervised machine learning techniques to classify email messages as spam or legitimate messages.",
+    technologies: [
+      "Python",
+      "NLP",
+      "Pandas",
+      "Scikit-learn",
+      "Text Processing",
+    ],
+    result: "Binary classification project",
+    category: "Machine Learning",
+    status: "Completed",
+  },
+  {
+    number: "03",
     title: "Sentiment Analysis",
     subtitle: "Natural Language Processing",
     description:
@@ -18,42 +55,6 @@ const projects = [
       "Logistic Regression",
     ],
     result: "Approximately 75% accuracy",
-    category: "Machine Learning",
-    status: "Completed",
-  },
-  {
-    number: "02",
-    title: "Housing Price Prediction",
-    subtitle: "Supervised Machine Learning",
-    description:
-      "Built a machine learning regression system using Indian property listing data. Performed data cleaning, feature engineering, model comparison and evaluation to estimate property listing prices.",
-    technologies: [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Matplotlib",
-      "Scikit-learn",
-      "Extra Trees Regressor",
-      "FastAPI",
-    ],
-    result: "MAE: Approximately ₹27.52 lakh",
-    category: "Data Science",
-    status: "Completed",
-  },
-  {
-    number: "03",
-    title: "Email Spam Classification",
-    subtitle: "Text Classification",
-    description:
-      "Explored text preprocessing and supervised machine learning techniques to classify email messages as spam or legitimate messages.",
-    technologies: [
-      "Python",
-      "NLP",
-      "Pandas",
-      "Scikit-learn",
-      "Text Processing",
-    ],
-    result: "Binary classification project",
     category: "Machine Learning",
     status: "Completed",
   },
@@ -180,5 +181,3 @@ export default function Projects() {
     </section>
   );
 }
-
-

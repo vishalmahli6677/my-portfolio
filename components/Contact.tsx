@@ -14,7 +14,7 @@ const contactLinks = [
     title: "GitHub",
     detail: "Explore my projects",
     icon: "⌘",
-    link: "YOUR_GITHUB_URL",
+    link: "https://github.com/vishalmahli6677",
   },
   {
     title: "LinkedIn",
